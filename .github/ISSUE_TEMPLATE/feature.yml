@@ -1,0 +1,29 @@
+name: Feature
+description: 기능 구현 또는 기술 실험
+title: "[Feature] "
+labels: [feature]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 해결할 문제
+      description: 기술이 아니라 사용자·운영 관점의 문제를 적습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 작업 범위
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 완료 조건
+      description: 테스트하거나 측정할 수 있는 조건을 적습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: non_scope
+    attributes:
+      label: 제외 범위

@@ -1,0 +1,31 @@
+name: Experiment
+description: 동시성·성능·장애 시나리오 실험
+title: "[Experiment] "
+labels: [experiment]
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: 가설
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: 실험 조건
+      description: 데이터, 동시 요청 수, 인프라 사양을 포함합니다.
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: 측정 지표
+      description: 정합성, TPS, p50/p95/p99, 오류율 등을 적습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: 의사결정 기준
+    validations:
+      required: true
